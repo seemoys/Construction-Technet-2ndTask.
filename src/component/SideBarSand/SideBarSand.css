@@ -1,0 +1,29 @@
+.sand-list {
+  list-style-type: none;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f8f9fb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 75px;
+}
+
+.sand-item {
+  font-size: 10px;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.sand-item.active{
+  color: blue;
+  background-color: aqua;
+}
